@@ -1,4 +1,4 @@
-# Written by dev/scripts/homebrew-formula.sh of clyote/clyote for the release v0.1.5.
+# Written by dev/scripts/homebrew-formula.sh of clyote/clyote for the release v0.1.6.
 class Clyote < Formula
   desc "Load data from APIs into files, object storage and databases"
   homepage "https://github.com/clyote/clyote"
@@ -7,19 +7,19 @@ class Clyote < Formula
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/clyote/clyote/releases/download/v0.1.5/clyote-0.1.5-darwin-arm64.tar.gz"
-      sha256 "f010c2aa1e6f6379f30c56d3187433032f036ef0bd9a5be62fee683b5f0a722e"
+      url "https://github.com/clyote/clyote/releases/download/v0.1.6/clyote-0.1.6-darwin-arm64.tar.gz"
+      sha256 "18428b4eae5bcaf91e85aed2e3b921cbf9843bbafa7f78367d4b849e1e9b6013"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/clyote/clyote/releases/download/v0.1.5/clyote-0.1.5-linux-arm64.tar.gz"
-      sha256 "42024ee96e2b4858338c269ca11c48526a3108d2e00aee404af404aead7ca8cf"
+      url "https://github.com/clyote/clyote/releases/download/v0.1.6/clyote-0.1.6-linux-arm64.tar.gz"
+      sha256 "771c61b7ce40148fc8a567dd1833a8055a25b4206554a08bb845df51eb14493b"
     end
     on_intel do
-      url "https://github.com/clyote/clyote/releases/download/v0.1.5/clyote-0.1.5-linux-amd64.tar.gz"
-      sha256 "e60876fe70f147ca44d998753c4985707c58a3d7ba20edf6f5ff86e1b83bd6d8"
+      url "https://github.com/clyote/clyote/releases/download/v0.1.6/clyote-0.1.6-linux-amd64.tar.gz"
+      sha256 "40bda3026b9535b36eea12fdbca778704352e2a8d2780353f751187da6a0cd27"
     end
   end
 
